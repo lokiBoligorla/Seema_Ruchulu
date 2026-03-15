@@ -23,6 +23,15 @@ const Hero = () => {
             <span className="highlight-item"><CheckCircle size={16} /> Dine-In • Takeaway • Delivery</span>
           </div>
 
+          <div className="hero-special-feature">
+            <div className="feature-badge">Signature Dish</div>
+            <div className="feature-text">
+              <span className="dish-name">Ragi Mudda [Sangati] with Natu Kodi Pulusu</span>
+              <span className="dish-price">₹80.00</span>
+            </div>
+            <p className="feature-desc">Experience the true fire of Rayalaseema</p>
+          </div>
+
           <div className="hero-actions">
             <a href="tel:07993185945" className="btn btn-primary btn-large">
               <Phone size={20} /> Call Now

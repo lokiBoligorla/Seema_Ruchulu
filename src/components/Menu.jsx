@@ -49,6 +49,14 @@ const specialtiesItems = [
     price: '₹340',
     image: '/images/pichi_pulao_1773589782991.png',
     tag: 'Chef Special'
+  },
+  {
+    id: 7,
+    name: 'Ragi Mudda [Sangati]',
+    description: 'Traditional Rayalaseema millet & rice ball, best served with spicy Natu Kodi Pulusu.',
+    price: '₹80.00',
+    image: '/images/andhra_meals_1773589807800.png',
+    tag: 'Highlight'
   }
 ];
 

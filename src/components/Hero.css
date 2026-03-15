@@ -73,12 +73,13 @@
   display: flex;
   align-items: center;
   gap: 8px;
-  background-color: rgba(255, 255, 255, 0.1);
+  background-color: rgba(247, 241, 227, 0.95); /* High opacity soft beige */
+  color: var(--primary-color); /* Dark text for contrast */
   padding: 8px 16px;
   border-radius: var(--radius-full);
   font-size: 0.95rem;
-  font-weight: 500;
-  border: 1px solid rgba(255, 255, 255, 0.2);
+  font-weight: 600; /* Bolder text */
+  border: 1px solid rgba(255, 255, 255, 0.4);
   backdrop-filter: blur(4px);
 }
 
@@ -101,6 +102,68 @@
     opacity: 1;
     transform: translateY(0);
   }
+}
+
+/* Special Feature Highlight */
+.hero-special-feature {
+  background: rgba(0, 0, 0, 0.4);
+  backdrop-filter: blur(8px);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  padding: 16px 24px;
+  border-radius: var(--radius-lg);
+  margin-bottom: 2rem;
+  display: inline-flex;
+  flex-direction: column;
+  align-items: flex-start;
+  text-align: left;
+  border-left: 4px solid var(--accent-color);
+  animation: pulseHighlight 3s infinite alternate;
+}
+
+@keyframes pulseHighlight {
+  0% { box-shadow: 0 0 0 0 rgba(220, 38, 38, 0.4); }
+  100% { box-shadow: 0 0 15px 5px rgba(220, 38, 38, 0.1); }
+}
+
+.feature-badge {
+  background-color: var(--accent-color);
+  color: white;
+  font-size: 0.75rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  padding: 4px 8px;
+  border-radius: var(--radius-sm);
+  margin-bottom: 8px;
+  letter-spacing: 1px;
+}
+
+.feature-text {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.dish-name {
+  color: white;
+  font-family: var(--font-heading);
+  font-size: 1.5rem;
+  font-weight: 700;
+}
+
+.dish-price {
+  color: var(--accent-color);
+  font-size: 1.25rem;
+  font-weight: 800;
+  background: white;
+  padding: 2px 8px;
+  border-radius: var(--radius-sm);
+}
+
+.feature-desc {
+  color: rgba(255,255,255,0.8);
+  font-size: 0.9rem;
+  margin-top: 4px;
 }
 
 @media (max-width: 768px) {
@@ -127,8 +190,10 @@
     font-size: 1.1rem;
   }
   
-  .hero-highlights {
+  .hero-highlights, .hero-special-feature {
     justify-content: center;
+    align-items: center;
+    text-align: center;
   }
 
   .hero-actions {

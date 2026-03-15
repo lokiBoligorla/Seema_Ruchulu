@@ -9,10 +9,10 @@ const About = () => {
   return (
     <section id="about" className="section about-section">
       <div className="container about-container">
-        <div className="about-image-wrapper" style={{cursor: 'pointer'}} onClick={() => openLightbox('/images/andhra_meals_1773589807800.png')}>
+        <div className="about-image-wrapper" style={{cursor: 'pointer'}} onClick={() => openLightbox('/images/Image1.jpeg')}>
           <img 
-            src="/images/andhra_meals_1773589807800.png" 
-            alt="Traditional Andhra Meal" 
+            src="/images/Image1.jpeg" 
+            alt="Seema Ruchulu Physical Menu" 
             className="about-image"
           />
           <div className="rating-badge">

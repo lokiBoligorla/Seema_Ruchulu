@@ -14,6 +14,14 @@ const Navbar = () => {
     return () => window.removeEventListener('scroll', handleScroll);
   }, []);
 
+  useEffect(() => {
+    if (isMenuOpen) {
+      document.body.style.overflow = 'hidden';
+    } else {
+      document.body.style.overflow = 'unset';
+    }
+  }, [isMenuOpen]);
+
   const navLinks = [
     { name: 'Home', href: '#home' },
     { name: 'Menu', href: '#menu' },
@@ -23,7 +31,7 @@ const Navbar = () => {
   ];
 
   return (
-    <nav className={`navbar ${isScrolled ? 'scrolled' : ''}`}>
+    <nav className={`navbar ${isScrolled || isMenuOpen ? 'scrolled' : ''}`}>
       <div className="container nav-container">
         <a href="#" className="logo">
           Seema Ruchulu

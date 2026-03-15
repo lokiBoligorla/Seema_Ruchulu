@@ -1,0 +1,109 @@
+.testimonials-section {
+  background-color: var(--secondary-color);
+  position: relative;
+  overflow: hidden;
+}
+
+.testimonials-carousel-container {
+  position: relative;
+  z-index: 1;
+  padding-bottom: 48px; /* Room for pagination */
+}
+
+/* We don't need the grid anymore, removing .testimonials-grid */
+
+.testimonial-card {
+  background-color: white;
+  padding: 40px 32px;
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-sm);
+  position: relative;
+  transition: all 0.3s ease;
+  height: 100%;
+  border: 1px solid rgba(0,0,0,0.05);
+  display: flex;
+  flex-direction: column;
+}
+
+.testimonial-card:hover {
+  transform: translateY(-5px);
+  box-shadow: var(--shadow-md);
+}
+
+.quote-icon {
+  position: absolute;
+  top: 24px;
+  right: 24px;
+  color: var(--secondary-color);
+  opacity: 0.5;
+}
+
+.testimonial-card .stars {
+  margin-bottom: 20px;
+}
+
+.testimonial-text {
+  font-size: 1.1rem;
+  color: var(--text-dark);
+  line-height: 1.6;
+  margin-bottom: 32px;
+  font-weight: 500;
+  font-style: italic;
+}
+
+.testimonial-author {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  border-top: 1px solid rgba(0,0,0,0.05);
+  padding-top: 24px;
+  margin-top: auto;
+}
+
+.author-avatar {
+  width: 48px;
+  height: 48px;
+  background-color: var(--primary-color);
+  color: white;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: var(--font-heading);
+  font-size: 1.25rem;
+  font-weight: 700;
+}
+
+.author-info {
+  display: flex;
+  flex-direction: column;
+}
+
+.author-name {
+  font-weight: 700;
+  color: var(--primary-color);
+  font-size: 1.05rem;
+}
+
+.author-role {
+  font-size: 0.85rem;
+  color: var(--text-muted);
+}
+
+/* Swiper Overrides */
+.testimonials-swiper {
+  padding: 20px 0 60px;
+  margin: -20px 0 -60px;
+}
+
+.swiper-slide {
+  height: auto; /* Let slides stretch to equal height */
+}
+
+.swiper-pagination-bullet {
+  background: var(--text-muted);
+}
+
+.swiper-pagination-bullet-active {
+  background: var(--accent-color);
+}
